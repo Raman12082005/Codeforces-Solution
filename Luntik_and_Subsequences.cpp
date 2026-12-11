@@ -3,10 +3,8 @@ using namespace std;
 long long pow(int exp){
     long long base = 2;
     long long val = base;
-    while(exp){
-        if(exp & 1) val *= base;
-        base *= base;
-        exp >>= 1;
+    for(int i=0; i<exp; i++){
+        val *= base;
     }
     return val/2;
 }
